@@ -1,0 +1,94 @@
+{
+  "result": [
+    {
+      "no": "1",
+      "name": "Ernando Ari",
+      "birth_date": "1998-07-27",
+      "position": "Goalkeeper",
+      "international": "18 Caps",
+      "team": "Persebaya Surabaya",
+      "poster": "https://i.imgur.com/YkGao0V.png"
+    },
+    {
+      "no": "2",
+      "name": "Pratama Arhan",
+      "birth_date": "2001-12-21",
+      "position": "Left Back",
+      "international": "32 Caps",
+      "team": "Suwon FC",
+      "poster": "https://i.imgur.com/gO2stzD.png"
+    },
+    {
+      "no": "3",
+      "name": "Elkan Baggott",
+      "birth_date": "2002-10-23",
+      "position": "Center Back",
+      "international": "27 Caps",
+      "team": "Ipswich Town",
+      "poster": "https://i.imgur.com/juPSIaO.png"
+    },
+    {
+      "no": "4",
+      "name": "Jordi Amat",
+      "birth_date": "1992-03-21",
+      "position": "Center Back",
+      "international": "22 Caps",
+      "team": "Johor Darul Ta'zim",
+      "poster": "https://i.imgur.com/zqwRVZd.png"
+    },
+    {
+      "no": "5",
+      "name": "Rizky Ridho",
+      "birth_date": "2001-10-21",
+      "position": "Center Back",
+      "international": "28 Caps",
+      "team": "Persija Jakarta",
+      "poster": "https://i.imgur.com/tVpRhV2.png"
+    },
+    {
+      "no": "6",
+      "name": "Marselino Ferdinan",
+      "birth_date": "2004-09-09",
+      "position": "Attacking Midfielder",
+      "international": "22 Caps",
+      "team": "KMSK Deinze",
+      "poster": "https://i.imgur.com/wMCLtpV.png"
+    },
+    {
+      "no": "7",
+      "name": "Asnawi Mangkualam",
+      "birth_date": "1999-10-04",
+      "position": "Right Back",
+      "international": "36 Caps",
+      "team": "Jeonnam Dragons",
+      "poster": "https://i.imgur.com/rhIemh4.png"
+    },
+    {
+      "no": "8",
+      "name": "Sandy Walsh",
+      "birth_date": "1995-03-14",
+      "position": "Right Back",
+      "international": "10 Caps",
+      "team": "KV Mechelen",
+      "poster": "https://i.imgur.com/rhJX6es.png"
+    },
+    {
+      "no": "9",
+      "name": "Shin Tae-yong",
+      "birth_date": "1970-04-11",
+      "position": "Manager",
+      "international": "Pelatih Timnas",
+      "team": "Timnas Indonesia",
+      "poster": "https://i.imgur.com/UGHnTRw.png"
+    },
+    {
+      "no": "10",
+      "name": "Rafael Struick",
+      "birth_date": "2003-03-27",
+      "position": "Forward",
+      "international": "18 Caps",
+      "team": "ADO Den Haag",
+      "poster": "https://i.imgur.com/CLVyyzq.png"
+    }
+  ]
+}
